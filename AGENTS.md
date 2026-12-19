@@ -2,6 +2,7 @@
 
 - Do not start local development servers, Expo, API watchers, Docker services, database services, or any long-running runtime environment unless the user explicitly asks for it in that turn.
 - The user manages the local environment manually. Prefer build/typecheck commands and file changes; leave run instructions in the final response instead of launching servers.
+- For UI changes, use an already running app or preview for matched before and after captures. If none is available, report the missing visual check and continue with the applicable nonpersistent checks. Leave user-managed processes alone.
 - Preserve the current Expo Router auth structure in `apps/mobile/app`:
   - `sign-in.tsx` is the only public auth entry screen.
   - `onboarding.tsx` is the mandatory intermediate step for authenticated users who still do not have a completed profile.
